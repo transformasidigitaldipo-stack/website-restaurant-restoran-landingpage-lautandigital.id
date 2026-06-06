@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<!--
+  Website Restoran Modern
+  Dibuat oleh: lautandigital.id
+  Hak Cipta © 2026 lautandigital.id — Semua hak dilindungi.
+-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savora — Restoran Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Savora<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#ulasan">Ulasan</a></li>
+        <li><a href="#reservasi">Reservasi</a></li>
+      </ul>
+      <a href="#reservasi" class="btn btn-nav">Pesan Meja</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+    </div>
+    <div class="container hero-content">
+      <span class="hero-badge">✦ Pengalaman Kuliner Terbaik</span>
+      <h1 class="hero-title">
+        Rasa yang <em>Menggugah</em><br />Selera Anda
+      </h1>
+      <p class="hero-desc">
+        Nikmati sajian autentik dengan bahan-bahan segar pilihan, diracik oleh chef berpengalaman dalam suasana yang hangat dan modern.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+        <a href="#tentang" class="btn btn-outline">Cerita Kami</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>12+</strong><span>Tahun Pengalaman</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>200+</strong><span>Menu Spesial</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>50k+</strong><span>Pelanggan Puas</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-plate">
+        <div class="plate-ring ring-1"></div>
+        <div class="plate-ring ring-2"></div>
+        <div class="plate-emoji">🍽️</div>
+      </div>
+      <div class="float-card card-1">🌿 Bahan Segar</div>
+      <div class="float-card card-2">⭐ Rating 4.9</div>
+      <div class="float-card card-3">🔥 Menu Populer</div>
+    </div>
+  </section>
+
+  <!-- ===== TENTANG ===== -->
+  <section class="tentang section" id="tentang">
+    <div class="container tentang-grid">
+      <div class="tentang-visual">
+        <div class="visual-box main-box">
+          <span class="visual-icon">👨‍🍳</span>
+          <p>Chef Profesional</p>
+        </div>
+        <div class="visual-box side-box-1">
+          <span class="visual-icon">🥗</span>
+          <p>Bahan Organik</p>
+        </div>
+        <div class="visual-box side-box-2">
+          <span class="visual-icon">🏆</span>
+          <p>Award Winning</p>
+        </div>
+        <div class="badge-years">12<small>Tahun</small></div>
+      </div>
+      <div class="tentang-text">
+        <span class="section-label">Tentang Kami</span>
+        <h2 class="section-title">Kami Memasak dengan Hati &amp; Dedikasi</h2>
+        <p>
+          Savora lahir dari passion mendalam terhadap kuliner Indonesia yang kaya rempah. Sejak 2014, kami berkomitmen menghadirkan cita rasa otentik dengan sentuhan modern yang memanjakan lidah.
+        </p>
+        <p>
+          Setiap hidangan kami dibuat dari bahan-bahan segar lokal pilihan, tanpa pengawet, dengan resep yang telah diwariskan turun-temurun dan disempurnakan oleh tim chef kami yang berpengalaman.
+        </p>
+        <div class="tentang-features">
+          <div class="feature-item">
+            <div class="feature-icon">🌱</div>
+            <div>
+              <strong>100% Bahan Segar</strong>
+              <p>Dipilih setiap pagi dari pasar lokal terpercaya.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🍳</div>
+            <div>
+              <strong>Dimasak to Order</strong>
+              <p>Setiap sajian dibuat fresh saat Anda memesan.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#reservasi" class="btn btn-primary">Kunjungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Menu Pilihan</span>
+        <h2 class="section-title">Sajian Terbaik untuk Anda</h2>
+        <p class="section-desc">Dari menu sarapan hingga makan malam, setiap hidangan kami hadirkan dengan penuh cinta.</p>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="populer">🔥 Populer</button>
+        <button class="tab-btn" data-tab="utama">🍽️ Utama</button>
+        <button class="tab-btn" data-tab="minuman">🥤 Minuman</button>
+        <button class="tab-btn" data-tab="dessert">🍮 Dessert</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BANNER CTA ===== -->
+  <section class="banner-cta">
+    <div class="container banner-inner">
+      <div class="banner-text">
+        <h2>Promo Spesial Hari Ini!</h2>
+        <p>Dapatkan diskon 20% untuk pemesanan pertama Anda melalui website ini.</p>
+      </div>
+      <a href="#reservasi" class="btn btn-white">Klaim Promo Sekarang</a>
+    </div>
+  </section>
+
+  <!-- ===== ULASAN ===== -->
+  <section class="ulasan section" id="ulasan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ulasan Pelanggan</span>
+        <h2 class="section-title">Apa Kata Mereka?</h2>
+      </div>
+      <div class="ulasan-slider" id="ulasanSlider">
+        <div class="ulasan-track" id="ulasanTrack">
+          <div class="ulasan-card">
+            <div class="stars">★★★★★</div>
+            <p>"Makanannya luar biasa! Rendang di sini adalah yang terbaik yang pernah saya makan. Suasana restorannya juga sangat nyaman."</p>
+            <div class="reviewer"><div class="avatar">A</div><div><strong>Andi Pratama</strong><span>Jakarta</span></div></div>
+          </div>
+          <div class="ulasan-card">
+            <div class="stars">★★★★★</div>
+            <p>"Service sangat ramah dan cepat. Gulai ayamnya mantap banget, saya pasti akan kembali lagi bersama keluarga!"</p>
+            <div class="reviewer"><div class="avatar">S</div><div><strong>Sari Dewi</strong><span>Bandung</span></div></div>
+          </div>
+          <div class="ulasan-card">
+            <div class="stars">★★★★☆</div>
+            <p>"Tempat yang sangat instagramable dengan menu yang tidak mengecewakan. Es dawet duren-nya wajib dicoba!"</p>
+            <div class="reviewer"><div class="avatar">R</div><div><strong>Rizky Aditya</strong><span>Surabaya</span></div></div>
+          </div>
+          <div class="ulasan-card">
+            <div class="stars">★★★★★</div>
+            <p>"Sudah 3 tahun langganan di sini. Kualitas masakan konsisten dan harga sangat sepadan. Highly recommended!"</p>
+            <div class="reviewer"><div class="avatar">M</div><div><strong>Maya Salsabila</strong><span>Yogyakarta</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVASI ===== -->
+  <section class="reservasi section" id="reservasi">
+    <div class="container reservasi-grid">
+      <div class="reservasi-info">
+        <span class="section-label">Hubungi Kami</span>
+        <h2 class="section-title">Buat Reservasi Meja</h2>
+        <p>Pastikan meja Anda sudah siap. Reservasi minimal H-1 sebelum kunjungan.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div><strong>Alamat</strong><p>Jl. Kuliner Raya No. 88, Jakarta Selatan</p></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div><strong>Telepon</strong><p>+62 812-3456-7890</p></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div><strong>Jam Buka</strong><p>Senin – Minggu: 10.00 – 22.00 WIB</p></div>
+          </div>
+        </div>
+      </div>
+      <form class="reservasi-form" id="reservasiForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Budi Santoso" required />
+            <span class="form-error" id="namaError"></span>
+          </div>
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required />
+            <span class="form-error" id="teleponError"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tanggal">Tanggal Kunjungan</label>
+            <input type="date" id="tanggal" name="tanggal" required />
+            <span class="form-error" id="tanggalError"></span>
+          </div>
+          <div class="form-group">
+            <label for="waktu">Waktu</label>
+            <select id="waktu" name="waktu" required>
+              <option value="">Pilih Waktu</option>
+              <option>10:00</option><option>11:00</option><option>12:00</option>
+              <option>13:00</option><option>14:00</option><option>17:00</option>
+              <option>18:00</option><option>19:00</option><option>20:00</option>
+              <option>21:00</option>
+            </select>
+            <span class="form-error" id="waktuError"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="tamu">Jumlah Tamu</label>
+          <div class="tamu-counter">
+            <button type="button" class="counter-btn" id="tamuMinus">−</button>
+            <span id="tamuCount">2</span>
+            <button type="button" class="counter-btn" id="tamuPlus">+</button>
+          </div>
+          <input type="hidden" id="tamu" name="tamu" value="2" />
+        </div>
+        <div class="form-group">
+          <label for="catatan">Catatan Khusus (opsional)</label>
+          <textarea id="catatan" name="catatan" rows="3" placeholder="Alergi makanan, meja spesial, dll."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span class="btn-text">Konfirmasi Reservasi</span>
+          <span class="btn-loader" style="display:none">⏳ Mengirim...</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">Savora<span>.</span></a>
+        <p>Menghadirkan cita rasa terbaik Indonesia dengan sentuhan modern sejak 2014.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#ulasan">Ulasan</a></li>
+          <li><a href="#reservasi">Reservasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#">Dine In</a></li>
+          <li><a href="#">Take Away</a></li>
+          <li><a href="#">Catering</a></li>
+          <li><a href="#">Private Dining</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="#">Kebijakan Privasi</a></li>
+          <li><a href="#">Syarat & Ketentuan</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Karir</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Savora Restaurant. Dibuat dengan ❤️ oleh <a href="https://lautandigital.id" target="_blank">lautandigital.id</a></p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
